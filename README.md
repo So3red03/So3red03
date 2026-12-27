@@ -12,15 +12,6 @@
 
 </div>
 
-## 🏭 Software Factory
-
-How a business request becomes a feature running in production:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/software-factory-dark.svg" />
-  <img src="./assets/software-factory-light.svg" width="100%" alt="Software factory: a business request goes through design, build, verify, ship and operate. A change that fails verification goes back to build, and production incidents come back to build as root-cause fixes." />
-</picture>
-
 ---
 
 ## 🧑‍💻 About Me
@@ -81,6 +72,17 @@ Production web and mobile products for customers, service providers and operatio
 - **HRM (core contributor):** employee management, attendance tracking and mobile timekeeping, from first release to thousands of users.
 
 </details>
+
+---
+
+## 🏭 Software Factory
+
+How a business request becomes a feature running in production:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/software-factory-dark.svg" />
+  <img src="./assets/software-factory-light.svg" width="100%" alt="Software factory: a business request goes through design, build, verify, ship and operate. A change that fails verification goes back to build, and production incidents come back to build as root-cause fixes." />
+</picture>
 
 ---
 
