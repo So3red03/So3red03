@@ -1,121 +1,115 @@
-# 👋 Hi, I'm Thanh Huy (Daniel)
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Fullstack+Developer;ERP+%7C+POS+%7C+HRM+Systems;Clean+Architecture+%7C+REST+APIs+%7C+AWS;Building+Real-World+Business+Systems" />
+# Hi, I'm Thanh Huy (Daniel) 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%C2%B7+Technical+Lead;ERP+%C2%B7+POS+%C2%B7+HRM+%C2%B7+Master+Data;Node.js+%C2%B7+TypeScript+%C2%B7+Django+%C2%B7+SAP+BTP;Start+from+the+business+problem" alt="Typing SVG" />
+
+<p>
+  <a href="https://www.linkedin.com/in/danielthanhhuy"><img src="https://img.shields.io/badge/LinkedIn-danielthanhhuy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:huy49224@gmail.com"><img src="https://img.shields.io/badge/Email-huy49224-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Ho_Chi_Minh_City-Vietnam-DA251D?style=for-the-badge" alt="Ho Chi Minh City, Vietnam" />
 </p>
 
+</div>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Fullstack%20Developer-blue"/>
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Business%20Logic-green"/>
-  <img src="https://img.shields.io/badge/Production-AWS-orange"/>
-  <img src="https://img.shields.io/badge/Location-Vietnam-red"/>
+  <img src="./assets/software-factory.svg" width="100%" alt="Software factory: a business request moves through request, design, build, verify, ship and operate. A change that fails verification goes back to build before it ships." />
 </p>
 
 ---
 
-## 📫 Contact
+## 🧑‍💻 About Me
 
-- 📧 huy49224@gmail.com  
-- 💼 [LinkedIn](https://www.linkedin.com/in/danielthanhhuy)  
-- 💻 [GitHub](https://github.com/So3red03)
+I'm a **Fullstack Developer** who starts from the business problem: how a company actually operates, and which technology makes that work faster, cheaper or more reliable. I've shipped ERP, POS, HRM and enterprise master-data systems to production, working with teams in Japan, Indonesia and overseas enterprise clients.
 
----
-
-## 🧠 About Me
-
-Fullstack Developer with a **backend-first mindset**, specializing in building **real-world enterprise systems** like ERP, POS, and HRM.
-
-I focus on:
-- Designing **transaction-safe systems** (financial flows, consistency, integrity)
-- Translating messy business requirements into **clean, scalable architectures**
-- Delivering **production-ready systems on AWS**
-
-💡 I’ve worked closely with **international teams (Japan)** and non-tech stakeholders (HR, Accounting, Sales), so I’m comfortable bridging **business ↔ engineering**.
+- 🏢 **Now:** Software Engineer @ Laidon Group, and Fullstack Developer @ Ayasan Japan
+- 🎓 **Education:** Software Engineering @ Saigon Technology University (2021 – 2025)
+- 🤖 **Workflow:** AI-assisted development with Claude Code and Codex, always checked against real data before it ships
 
 ---
 
-## ⚙️ What I Actually Do (Beyond Code)
+## 📈 Impact Highlights
 
-- 🧩 Turn business workflows into **structured systems** (accounting, order lifecycle, HR flows)
-- 🔒 Ensure **data consistency & transaction integrity** in high-impact operations
-- 🏗️ Design backend using **Clean Architecture + SOLID**
-- 🔗 Build and maintain **RESTful APIs for real production traffic**
-- ☁️ Deploy & operate systems on **AWS (EC2, RDS, S3, CloudWatch)**
-
----
-
-## 🧰 Tech Stack
-
-### 🖥️ Frontend
-![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![NextJS](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript%205-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite%206-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS%204-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
-
-### 🧠 Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-0C4B33?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST-A30000?style=flat-square)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
-### 🗄️ Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-### ⚡ State, Data & UI
-![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=flat-square)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square)
-![Radix UI](https://img.shields.io/badge/Radix%20UI-111111?style=flat-square)
-![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square)
-
-### 🚀 DevOps & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman)
+| | Result |
+|---|---|
+| ☁️ **Infrastructure optimisation** | **−75% cloud cost** after redesigning the infrastructure, with no impact on service stability |
+| 🌏 **Multi-market products** | Technical owner of web and mobile products running in **3 countries** (Japan, Vietnam, Indonesia) |
+| 🏗️ **Enterprise integration** | Backend work on a **50+ microservice** master-data platform on SAP BTP, integrated with on-premise SAP S/4HANA |
+| 🏢 **Enterprise products** | Shipped internal business systems to production: **ERP** (accounting, trial balance, financial statements), **POS** (order lifecycle and payments), **HRM** (attendance and mobile timekeeping for thousands of end users) and **CRM** |
 
 ---
 
-## 🏗️ Featured Work (Real Systems)
+## 💼 Experience
 
-### 🧾 ERP System
-- Built financial logic: **accounting flows, debt tracking, transaction processing**
-- Implemented **trial balance & financial reports**
-- Ensured **data consistency across critical financial operations**
+<details open>
+<summary><b>Laidon Group</b>, Backend / Integration Engineer · <i>Ho Chi Minh City · Jun 2026 – Present</i></summary>
+<br />
 
-### 🛒 POS System
-- Designed **order lifecycle & transaction workflows**
-- Built APIs for **high-frequency transaction handling**
-- Focused on **system reliability & consistency under load**
+Enterprise Master Data Governance platform for a global client: Node.js CAP, TypeScript, SAP HANA, Event Mesh, Cloud Foundry on SAP BTP.
 
-### 🧑‍💼 HRM Platform
-- Developed from scratch → production (**1000+ users scale**)
-- Built **attendance tracking & employee management**
-- Integrated **mobile timekeeping + real-world constraints**
+- **Production support:** own incoming defects from investigation to a verified fix, working directly with the client's business analysts and QA across time zones.
+- **Backend development:** fixes and enhancements in the business-logic, validation and data-merge layers of the core services.
+- **System integration:** cloud services to on-premise SAP S/4HANA, plus async service-to-service messaging over Event Mesh (auth, payload mapping, failure handling).
+- **Data investigation:** SQL against live SAP HANA schemas to confirm hypotheses and validate fixes with real data.
 
-### 🌍 International Projects (Japan)
-- **PDJ Platform**: property investment system (multi-role architecture)
-- **Blueforce**: recruitment platform (auth, workflows, production deployment)
-- Worked with **AWS infrastructure & CI/CD pipelines**
+</details>
+
+<details>
+<summary><b>Ayasan Japan</b>, Technical Lead / Fullstack Developer · <i>International team · Apr 2025 – Present</i></summary>
+<br />
+
+Production web and mobile products for customers, service providers and operations teams in Japan, Vietnam and Indonesia.
+
+- **Technical ownership:** make the technical decisions and run day-to-day operations across all three markets, working directly with international stakeholders.
+- **End-to-end delivery:** from requirement analysis to production release, on both web and mobile.
+- **Backend & APIs:** service layers, data models and REST APIs with Clean Architecture, including multi-role access for customers, providers and admins.
+- **Cloud & operations:** deployment, CI/CD, monitoring and incident handling; redesigned the infrastructure and cut cloud cost by 75%.
+
+</details>
+
+<details>
+<summary><b>TTMI JSC</b>, Fullstack Developer (ERP, HRM & CRM) · <i>Ho Chi Minh City · Apr 2025 – Apr 2026</i></summary>
+<br />
+
+- **ERP:** accounting workflows, debt tracking, trial balance and financial statements, with balance validation to keep financial data consistent.
+- **POS (backend co-lead):** order lifecycle and payment workflows, REST APIs for high-frequency transactions, business rules defined with accounting and sales.
+- **HRM (core contributor):** employee management, attendance tracking and mobile timekeeping, from first release to thousands of users.
+
+</details>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,nestjs,django,react,nextjs,tailwind&perline=9" alt="Languages and frameworks" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,aws,cloudflare,docker,githubactions,git,postman,vscode&perline=9" alt="Data, cloud and tooling" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **Backend & APIs** | Node.js, NestJS, SAP CAP, Django / DRF, REST API design, webhooks |
+| **Enterprise & Integration** | SAP BTP / Cloud Foundry, SAP HANA, Event Mesh, message-driven integration, SAPUI5 |
+| **Data** | PostgreSQL, SQL Server, SAP HANA, MongoDB, transactions and data integrity |
+| **Cloud & DevOps** | AWS (EC2, RDS, S3, IAM, CloudWatch), Cloudflare, Docker, CI/CD, Sentry |
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Zustand, shadcn/ui |
+| **Practices** | Clean Architecture, SOLID, unit and automation testing, root-cause diagnosis from production logs |
+| **Domains** | ERP, accounting, POS transactions, HRM, master data governance |
 
 ---
 
 ## 🧭 Engineering Philosophy
 
-> “Code is easy.  
-> Modeling real-world business correctly is the hard part.”
+> Code is easy. Modeling the real business correctly is the hard part.
 
-I care about:
-- Correctness > cleverness  
-- Consistency > quick hacks  
-- Systems that **survive production**, not just pass tests  
+I prefer correctness over cleverness, and systems that survive production over code that only passes tests.
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=So3red03&show_icons=true&theme=transparent"/>
-</p>
+<div align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top languages" />
+</div>
