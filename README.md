@@ -106,14 +106,6 @@ How a business request becomes a feature running in production:
 
 ---
 
-## 🧭 Engineering Philosophy
-
-> Code is easy. Modeling the real business correctly is the hard part.
-
-I prefer correctness over cleverness, and systems that survive production over code that only passes tests.
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
