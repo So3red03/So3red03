@@ -2,7 +2,7 @@
 
 # Hi, I'm Thanh Huy (Daniel) 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%C2%B7+Technical+Lead;ERP+%C2%B7+POS+%C2%B7+HRM+%C2%B7+Master+Data;Node.js+%C2%B7+TypeScript+%C2%B7+Django+%C2%B7+SAP+BTP;Start+from+the+business+problem" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Fullstack+Developer;ERP+%C2%B7+POS+%C2%B7+HRM+%C2%B7+Master+Data;Node.js+%C2%B7+TypeScript+%C2%B7+Django+%C2%B7+SAP+BTP;Start+from+the+business+problem" alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/danielthanhhuy"><img src="https://img.shields.io/badge/LinkedIn-danielthanhhuy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -12,9 +12,14 @@
 
 </div>
 
-<p align="center">
-  <img src="./assets/software-factory.svg" width="100%" alt="Software factory: a business request moves through request, design, build, verify, ship and operate. A change that fails verification goes back to build before it ships." />
-</p>
+## 🏭 Software Factory
+
+How a business request becomes a feature running in production:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/software-factory-dark.svg" />
+  <img src="./assets/software-factory-light.svg" width="100%" alt="Software factory: a business request goes through design, build, verify, ship and operate. A change that fails verification goes back to build, and production incidents come back to build as root-cause fixes." />
+</picture>
 
 ---
 
